@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Tutoring Cost Calculator";
+}
+
+<h1>Street Fighter 6 Coaching Calculator</h1>
+
+<p>
+    So the thing is I go out of my way to do coaching for free because I *love* teaching people about fighting games. However, I also love applesauce, so in order to make a functional calculator, I will charge a rate of one can of applesauce per 2 hours.
+</p>
+
+<div>
+    <label for="hours">Number of hours needed:</label><br />
+    <input type="number" id="hours" min="1" />
+    <span id="error" style="color:red;"></span>
+</div>
+
+<br />
+
+<div>
+    <label for="rate">Rate (per hour):</label><br />
+    <input type="text" id="rate" value="0.5 cans of applesauce" readonly />
+</div>
+
+<br />
+
+<div>
+    <button id="calculate">Calculate Total</button>
+</div>
+
+<br />
+
+<div>
+    <label for="total">Total cost:</label><br />
+    <input type="text" id="total" readonly />
+</div>
+
+<br />
+
+<a asp-controller="Home" asp-action="Index">
+    Back to Home
+</a>
+
+@section Scripts {
+    <script src="~/js/calculator.js"></script>
+}
